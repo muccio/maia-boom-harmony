@@ -1,0 +1,19 @@
+# macOS & OS files
+.DS_Store
+**/.DS_Store
+
+# Node & build outputs
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+macos/build/
+**/macos/build/
+
+# Compiled binaries & release archives (distributed via GitHub Releases)
+*.app/
+*.dmg
+*.zip
+
+# Reference third-party documentation (not redistributed)
+TB_Harmony22-gaming_manual_v4.pdf

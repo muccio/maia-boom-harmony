@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+:root {
+  --tb-bg-darkest: #1b1b1d;
+  --tb-bg-panel: #2b2b2e;
+  --tb-bg-header: #353539;
+  --tb-bg-control: #222225;
+  --tb-bg-hover: #3e3e44;
+  --tb-border: #161618;
+  --tb-border-light: #44444a;
+  --tb-accent: #2d82c7;
+  --tb-accent-bright: #49a4ec;
+  --tb-peg-green: #69a54a;
+  --tb-drawing-blue: #4f88c6;
+  --tb-cutter-orange: #c97d32;
+  --tb-bone-purple: #9966cc;
+  --tb-bake-teal: #3ea39c;
+  --tb-anchor-red: #d94646;
+  --tb-text: #d6d6da;
+  --tb-text-muted: #93939b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+  font-size: 12px;
+  background-color: var(--tb-bg-darkest);
+  color: var(--tb-text);
+}
+
+/* Harmony-style slim scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #1f1f22;
+}
+::-webkit-scrollbar-thumb {
+  background: #48484f;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #5c5c66;
+}
+
+/* Checkerboard transparency pattern for color pots & canvas */
+.checkerboard {
+  background-color: #2c2c30;
+  background-image:
+    linear-gradient(45deg, #43434a 25%, transparent 25%),
+    linear-gradient(-45deg, #43434a 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #43434a 75%),
+    linear-gradient(-45deg, transparent 75%, #43434a 75%);
+  background-size: 8px 8px;
+  background-position: 0 0, 0 4px, 4px -4px, -4px 0px;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+/* Custom range slider for Harmony UI */
+input[type="range"] {
+  accent-color: #49a4ec;
+}
